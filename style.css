@@ -1,0 +1,303 @@
+/* --- General & Typography --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f8f9fa;
+    line-height: 1.6;
+}
+.content-section {
+    padding: 60px 5%;
+    text-align: center;
+    max-width: 1200px;
+    margin: auto;
+}
+h2 {
+    color: #4a11e8; /* Deep Purple */
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    border-bottom: 3px solid #FFC107; /* Gold accent */
+    display: inline-block;
+    padding-bottom: 5px;
+}
+.cta-button, .secondary-button {
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    display: inline-block;
+    transition: background-color 0.3s, transform 0.3s;
+}
+.cta-button {
+    background-color: #FFC107;
+    color: #333;
+    margin-top: 20px;
+}
+.cta-button:hover {
+    background-color: #FFD54F;
+    transform: translateY(-2px);
+}
+.secondary-button {
+    background-color: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    margin-top: 15px;
+}
+.secondary-button:hover {
+    background-color: #fff;
+    color: #8E24AA;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background-color: #2494aa;
+    color: white;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo {
+    font-size: 1.8em;
+    font-weight: 900;
+    letter-spacing: 1px;
+}
+#navbar a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 15px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+#navbar a:hover {
+    color: #f8e409;
+}
+#menu-toggle {
+    display: none;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/vadodra.webp') no-repeat center center/cover;
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+.hero-content h1 {
+    font-size: 4em;
+    margin-bottom: 10px;
+}
+.hero-content p {
+    font-size: 1.5em;
+    font-weight: 300;
+}
+
+/* --- Feature Sections (Palace & Navratri) --- */
+.feature-section {
+    padding: 80px 5%;
+    display: flex;
+    align-items: center;
+    color: white;
+    text-align: left;
+}
+.palace-bg {
+   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/palace.jpg') no-repeat center center/cover;
+}
+.navratri-bg {
+   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('images/navratri2.avif') no-repeat center center/cover;
+}
+.feature-content {
+    max-width: 500px;
+}
+.right-align {
+    margin-left: auto; /* Pushes content to the right */
+    text-align: right;
+}
+.feature-content h2 {
+    color: white;
+    font-size: 3em;
+    border-bottom: none;
+}
+
+/* --- Attractions Grid --- */
+.grid-container {
+    cursor: pointer;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    text-align: left;
+}
+.attraction-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.attraction-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+.attraction-card h3 {
+    color: #FF9800; /* Orange */
+    margin-top: 0;
+}
+.attraction-card i {
+    margin-right: 10px;
+    color: #8E24AA;
+    text-decoration: none;
+}
+
+/* --- Gallery Section --- */
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+.gallery-item {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+.gallery-item:hover {
+    opacity: 0.8;
+}
+
+.food{
+    color: #333;
+}
+
+.food-container{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+.food-item{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+.food-item:hover{
+    opacity: 0.8s;
+}
+
+
+/* Modal Styling (from JS) */
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed;
+    z-index: 2000;
+    padding-top: 100px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.9);
+}
+.modal-content {
+    margin: auto;
+    display: block;
+    width: 80%;
+    max-width: 900px;
+}
+.close {
+    position: absolute;
+    top: 15px;
+    right: 35px;
+    color: #f1f1f1;
+    font-size: 40px;
+    font-weight: bold;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+/* --- Map & Footer --- */
+.map-contact {
+    padding: 60px 0;
+    text-align: center;
+    background-color: #e9ecef;
+}
+.map-placeholder {
+    max-width: 900px;
+    margin: 20px auto;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+.map-placeholder iframe {
+    width: 100%;
+    height: 450px;
+}
+
+footer {
+    background-color: #343a40;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 0.9em;
+}
+.social-links a {
+    color: white;
+    font-size: 1.5em;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+.social-links a:hover {
+    color: #FFC107;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 768px) {
+    .logo { font-size: 1.5em; }
+    .hero-content h1 { font-size: 2.5em; }
+    
+    #navbar { 
+        display: none; 
+        flex-direction: column;
+        width: 100%;
+        position: absolute;
+        top: 60px;
+        left: 0;
+        background-color: #8E24AA;
+    }
+    #navbar a { 
+        padding: 15px; 
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+    #menu-toggle {
+        display: block; 
+        background: none;
+        border: none;
+        color: white;
+        font-size: 1.5em;
+        cursor: pointer;
+    }
+    .nav-open {
+        display: flex !important;
+    }
+    
+    .feature-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .right-align {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr); /* 2 images per row on small screens */
+    }
+}

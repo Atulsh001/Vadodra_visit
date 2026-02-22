@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vadodara: The Cultural Capital of Gujarat</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Vadodara Tour</div>
+        <nav id="navbar">
+            <a href="#home">Home</a>
+            <a href="#palace">L. V. Palace</a>
+            <a href="#navratri">Navratri</a>
+            <a href="#attractions">Places</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#contact">Contact</a>
+            <a href="#booking">Booking</a>
+            <a href="#food">Food</a>
+        </nav>
+        <button id="menu-toggle" aria-label="Toggle Navigation"><i class="fas fa-bars"></i></button>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Experience Vadodara: Where Royalty Meets Culture</h1>
+            <p>Explore the heritage, art, and vibrant traditions of the Gaekwads' city.</p>
+            <a href="#attractions" class="cta-button">Discover Attractions <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </section>
+
+    <section id="palace" class="feature-section palace-bg">
+        <div class="feature-content">
+            <h2>Laxmi Vilas Palace: A Royal Saga</h2>
+            <p>This magnificent structure, four times the size of Buckingham Palace, is the enduring symbol of Vadodara's royal legacy. Built by Maharaja Sayajirao Gaekwad III, its Indo-Saracenic architecture and opulent interiors showcase the grandeur of a bygone era.</p>
+            <a href="#" class="secondary-button">Read Palace History</a>
+        </div>
+        
+    </section>
+    
+    <section id="navratri" class="feature-section navratri-bg">
+        <div class="feature-content right-align">
+            <h2>Navratri: The Garba Extravaganza</h2>
+            <p>Vadodara transforms into the world's largest open-air dance floor during the nine nights of Navratri. Experience the rhythmic energy, colorful traditional attire, and intricate steps of the folk dance, Garba, celebrated with unmatched passion here.</p>
+            <a href="#" class="secondary-button">View Garba Videos</a>
+        </div>
+        
+    </section>
+
+    <section id="attractions" class="attractions-grid content-section">
+        <h2>Top Must-Visit Attractions</h2>
+        <div class="grid-container">
+            <a href="https://www.gujarattourism.com/central-zone/vadodara/laxmi-vilas-palace.html"><div class="attraction-card"><h3><i class="fas fa-landmark" style="text-decoration: none;"></i> Laxmi Vilas Palace</h3><p>Royal Residence</p></div></a>
+            <a href="https://vmc.gov.in/ZooDetails.aspx"><div class="attraction-card"><h3><i class="fas fa-tree"></i> Sayaji Baug</h3><p>Park, Museum & Zoo</p></div></a>
+            <a href="https://www.gujarattourism.com/central-zone/vadodara/sursagar-lake.html"><div class="attraction-card"><h3><i class="fas fa-ship"></i> Sursagar Lake</h3><p>Iconic City Lake</p></div></a>
+            <a href="https://www.tripadvisor.in/Attraction_Review-g297613-d3983856-Reviews-EME_Temple-Vadodara_Vadodara_District_Gujarat.html"><div class="attraction-card"><h3><i class="fas fa-place-of-worship"></i> EME Temple</h3><p>Unique Aluminium Shrine</p></div></a>
+            <a href="https://whc.unesco.org/en/list/1101/"><div class="attraction-card"><h3><i class="fas fa-mountain"></i> Pavagadh (Near City)</h3><p>UNESCO Heritage Site</p></div></a>
+            <a href="https://www.bbc.com/news/world-asia-india-46028342"><div class="attraction-card"><h3><i class="fas fa-map-pin"></i> Statue of Unity (Near City)</h3><p>World's Tallest Statue</p></div></a>
+            <a href="https://www.makemytrip.com/hotels/vadodara-hotels.html" id="booking"><div class="attraction-card"><h3><i class="fas fa-map-pin"></i>Best hotel for stay</h3><p>Stay in vadodara</p></div></a>
+        </div>
+    </section>
+    
+    <section id="gallery" class="content-section gallery-section">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-container">
+            <img src="images/palace.jpg" alt="Palace View" class="gallery-item" onclick="openModal('gallery-1.jpg')">
+            <img src="images/garba.jpg" alt="Garba Dance" class="gallery-item" onclick="openModal('gallery-2.jpg')">
+            <img src="images/museum.jpg" alt="Museum Interior" class="gallery-item" onclick="openModal('gallery-3.jpg')">
+            <img src="images/sursagar-lake.jpg" alt="Sursagar Lake" class="gallery-item" onclick="openModal('gallery-4.jpg')">
+        </div>
+        <section id="food" class="content-section food-section">
+        <h2 class="food">Food gallery</h2>
+        <div class="food-container">
+            <a href="https://www.zomato.com/vadodara/jay-mahakali-sev-usal-kirti-stambh-wala-mandvi"><img src="images/sevusal.avif" alt="sev usal" class="food-item" onclick="openModal('gallery-1.jpg')"><p>Sev Usal</p></a>
+            <a href="https://www.zomato.com/vadodara/the-kaurs-kitchen-4-manjalpur"><img src="images/dalmakhni.webp" alt="dal makhani" class="food-item" onclick="openModal('gallery-2.jpg')"><p>Dal Makhni</p></a>
+            <a href="https://www.zomato.com/vadodara/saideep-dabeli-corner-karelibaug"><img src="images/dabeli.jpg" alt="dabeli" class="food-item" onclick="openModal('gallery-3.jpg')"><p>Dabeli</p></a>
+            <a href="https://www.justdial.com/Vadodara/Pyarelal-Kachoriwala-Near-Nyay-Mandir-Laheripura-Marg-Laheripura/0265PX265-X265-170605005239-Y9Z5_BZDET"><img src="images/kachori.jpg" alt="kachori" class="food-item" onclick="openModal('gallery-4.jpg')"><p>Kachori</p></a>
+        </div>
+
+        <div id="imageModal" class="modal">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <img class="modal-content" id="modalImage">
+        </div>
+    </section>
+
+    <section id="contact" class="map-contact">
+        <h2>Find Your Way</h2>
+        <div class="map-placeholder">
+            <p>Map Placeholder: **[Google Maps Embed Code would go here]**</p>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d119777.63673750036!2d73.1118742880709!3d22.322841662580766!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395fc8885c3b94d9%3A0x6a10065a7f920f78!2sVadodara%2C%20Gujarat!5e0!3m2!1sen!2sin!4v1678272895678!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+    </section>
+
+    <footer>
+        <p>Explore Vadodara &copy; 2025 | Developed with HTML, CSS, and JS</p>
+        <div class="social-links">
+            <a href="#"><i class="fab fa-facebook-f"></i></a>
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
